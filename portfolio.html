@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Portfolio · Empathy Machine</title>
-  <meta name="description" content="Empathy Machine. Portfolio: hihat and hot dogs.">
+  <meta name="description" content="Empathy Machine. Portfolio: hihat, hot dogs and Super Salamander.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ECEFF7'/%3E%3Ccircle cx='12' cy='16' r='9' fill='%23FF6B8A'/%3E%3Ccircle cx='20' cy='16' r='9' fill='%233D5AF1' style='mix-blend-mode:multiply'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -351,6 +351,49 @@ hot dogs for all dogs!</p>
           <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
           Source
         </a>
+      </div>
+    </article>
+
+    <article class="project">
+      <header>
+        <span class="mark" aria-hidden="true">
+          <img src="work/super-salamander.svg" alt="">
+        </span>
+        <h2>Super Salamander</h2>
+      </header>
+
+      <p class="tagline">A personal music teacher: name a song, get the sound.</p>
+
+      <div class="shots">
+        <a class="wide" href="work/super-salamander-home.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="work/super-salamander-home.jpg" loading="lazy" decoding="async" alt="The Super Salamander home screen, asking which song you are learning, with song and artist fields, Guitar, Drums and Keys choices, and a table of finished presets for songs by The Cure, Red Hot Chili Peppers and a-ha, each with an accuracy rating.">
+        </a>
+        <div class="pair">
+          <a class="wide" href="work/super-salamander-chain.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="work/super-salamander-chain.jpg" loading="lazy" decoding="async" alt="A guitar preset for Under the Bridge, showing a signal chain of fuzz, two amps and a compressor with Intro, Verse and Ending snapshots, and each knob setting listed beside the reason for it.">
+          </a>
+          <a class="wide" href="work/super-salamander-keys.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="work/super-salamander-keys.jpg" loading="lazy" decoding="async" alt="A keys preset for Take On Me, describing the synths on the record and how the main riff is rebuilt in Arturia Pigments, with buttons to install the preset in Arturia or create it in Ableton.">
+          </a>
+        </div>
+      </div>
+
+      <p class="summary">Name a song and an instrument, and Claude researches how that part was played and recorded, rebuilds it from the gear and plugins I own, and explains every choice.</p>
+
+      <ul class="highlights">
+        <li>Guitar presets for the Line 6 HX Stomp and Helix Native, written out as ready-to-load .hlx files.</li>
+        <li>Drum setups for EZdrummer 3 and Addictive Drums 2, and keys patches for Arturia and Native Instruments synths.</li>
+        <li>Research starts from the song's MusicBrainz credits, and each fact is labelled as documented for the session, documented for the era, or inferred.</li>
+        <li>Every preset carries an accuracy rating: how well the original is documented, and how closely the gear can reproduce it.</li>
+        <li>Arturia preset files are saved by the plugin itself, then opened again to check that the values stuck.</li>
+      </ul>
+
+      <ul class="tech">
+        <li>Elixir</li><li>Phoenix</li><li>LiveView</li><li>PostgreSQL</li><li>Claude API</li><li>Python</li>
+      </ul>
+
+      <div class="links">
+        <a href="https://gitlab.com/williamkohler/super_salamander" target="_blank" rel="noopener noreferrer">Source</a>
       </div>
     </article>
 
